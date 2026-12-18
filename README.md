@@ -91,17 +91,6 @@
   </a>
 </p>
 
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://ghchart.rshah.org/7BA05B/matheusSantkk"
-    alt="Matheus's GitHub Activity Chart"
-  />
-</p>
-
 <p align="center">
   <sub>🎵 <em>"Every time I rhyme, I'm trying to paint a picture..."</em> — Luv(sic)</sub>
 </p>
