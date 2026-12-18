@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/nujabes-banner.jpg" alt="Nujabes Luv(sic) inspired banner" width="100%" />
+  <img src="./assets/glitch-banner.gif" alt="Glitch pixel flower animated banner" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Matheus</h1>
@@ -10,24 +10,24 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=7BA05B&center=true&vCenter=true&repeat=true&width=640&lines=Front-End+Architecture+with+React+%26+TypeScript;Building+Reliable+Full-Stack+Systems+with+Node.js;E2E+%26+Unit+Testing+with+Playwright+%26+Vitest" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=E62E2D&center=true&vCenter=true&repeat=true&width=640&lines=Front-End+Architecture+with+React+%26+TypeScript;Building+Reliable+Full-Stack+Systems+with+Node.js;E2E+%26+Unit+Testing+with+Playwright+%26+Vitest" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/matheus-sant-dev/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-7BA05B?style=for-the-badge&logo=linkedin&logoColor=F4F7E6" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-2E5BFF?style=for-the-badge&logo=linkedin&logoColor=F5F5EB" alt="LinkedIn" />
   </a>
   <a href="mailto:matheusantana137@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-C85A2B?style=for-the-badge&logo=gmail&logoColor=F4F7E6" alt="Email" />
+    <img src="https://img.shields.io/badge/Email_Me-E62E2D?style=for-the-badge&logo=gmail&logoColor=F5F5EB" alt="Email" />
   </a>
   <a href="https://github.com/matheusSantkk" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-2F4F2F?style=for-the-badge&logo=github&logoColor=F4F7E6" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-16181F?style=for-the-badge&logo=github&logoColor=F5F5EB" alt="GitHub" />
   </a>
 </p>
 
 ---
 
-## 🌿 About Me
+## ⚡ About Me
 
 <table>
   <tr>
@@ -46,7 +46,7 @@
       </p>
     </td>
     <td width="36%" align="center" valign="middle">
-      <img src="./assets/Nujabes.jpg" alt="Nujabes watercolor artwork" width="240" />
+      <img src="./assets/glitch-ascii.jpg" alt="ASCII glitch artwork" width="240" />
     </td>
   </tr>
 </table>
@@ -72,12 +72,12 @@
 <p align="center">
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api?username=matheusSantkk&show_icons=true&bg_color=141A16&title_color=D8C354&text_color=F4F7E6&icon_color=7BA05B&border_color=4A6144"
+    src="https://github-readme-stats.vercel.app/api?username=matheusSantkk&show_icons=true&bg_color=050508&title_color=F2A93B&text_color=F5F5EB&icon_color=E62E2D&border_color=2A2E39"
     alt="Matheus GitHub Stats"
   />
   <img
     height="168"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusSantkk&layout=compact&bg_color=141A16&title_color=D8C354&text_color=F4F7E6&border_color=4A6144"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusSantkk&layout=compact&bg_color=050508&title_color=F2A93B&text_color=F5F5EB&border_color=2A2E39"
     alt="Top Languages"
   />
 </p>
@@ -85,12 +85,12 @@
 <p align="center">
   <a href="https://git.io/streak-stats">
     <img
-      src="https://streak-stats.demolab.com?user=matheusSantkk&theme=dark&background=141A16&border=4A6144&stroke=7BA05B&ring=D8C354&fire=C85A2B&currStreakNum=F4F7E6&currStreakLabel=D8C354&sideNums=F4F7E6&sideLabels=BAC8A5&dates=BAC8A5"
+      src="https://streak-stats.demolab.com?user=matheusSantkk&theme=dark&background=050508&border=2A2E39&stroke=E62E2D&ring=2E5BFF&fire=F2A93B&currStreakNum=F5F5EB&currStreakLabel=F2A93B&sideNums=F5F5EB&sideLabels=8B949E&dates=8B949E"
       alt="GitHub Streak Stats"
     />
   </a>
 </p>
 
 <p align="center">
-  <sub>🎵 <em>"Every time I rhyme, I'm trying to paint a picture..."</em> — Luv(sic)</sub>
+  <sub><code>// Present day, present time.</code></sub>
 </p>
