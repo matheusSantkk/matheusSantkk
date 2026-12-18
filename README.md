@@ -5,7 +5,7 @@
 <h1 align="center">Hi 👋, I'm Matheus</h1>
 
 <p align="center">
-  <strong>Front-End Engineer &amp; CTO Front-End @ Projeto Ytu</strong><br />
+  <strong>Front-End Engineer · Building Full-Stack Systems</strong><br />
   <sub>React · TypeScript · Node.js · Automated Testing (Playwright &amp; Vitest)</sub>
 </p>
 
@@ -33,10 +33,10 @@
   <tr>
     <td width="64%" valign="top">
       <p>
-        I'm a <strong>Front-End Engineer</strong> and <strong>CTO Front-End at Projeto Ytu</strong>, focused on building clean, accessible, and maintainable web applications with deliberate engineering over shortcuts.
+        I'm a <strong>Front-End Engineer</strong> focused on building clean, accessible, and maintainable web applications with deliberate engineering over shortcuts.
       </p>
       <ul>
-        <li><strong>Front-End Leadership:</strong> Defining UI architecture, component standards, and user flows at <strong>Projeto Ytu</strong>.</li>
+        <li><strong>UI Architecture:</strong> Designing scalable component systems, clean state management, and accessible user flows.</li>
         <li><strong>Core Front-End:</strong> Building responsive, type-safe interfaces with <strong>React</strong>, <strong>TypeScript</strong>, and <strong>Tailwind CSS</strong>.</li>
         <li><strong>Full-Stack Expansion:</strong> Designing back-end services and relational data models with <strong>Node.js</strong>, <strong>PostgreSQL</strong>, and <strong>SQLite</strong>.</li>
         <li><strong>Quality &amp; QA Automation:</strong> Ensuring reliability through automated E2E and unit tests with <strong>Playwright</strong> and <strong>Vitest</strong>.</li>
